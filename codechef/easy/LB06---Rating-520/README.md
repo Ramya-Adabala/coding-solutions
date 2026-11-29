@@ -56,7 +56,7 @@ Output
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T00:57:35.680Z  
+**Submitted:** 2026-11-29T02:10:33.129Z  
 
 ```py
 # Solution as follows
