@@ -59,9 +59,9 @@ In 2015-01-04, the temperature was higher than the previous day (20 -> 30).
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 446 ms (beats 82.85%)  
+**Runtime:** 435 ms (beats 85.33%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-11-28T00:58:11.592Z  
+**Submitted:** 2026-11-29T02:12:44.259Z  
 
 ```sql
 # Write your MySQL query statement below
