@@ -53,33 +53,15 @@ No
 
 ## Solution
 
-**Language:** Java  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-08-22T04:32:16.772Z  
+**Submitted:** 2026-11-29T02:11:43.364Z  
 
-```java
-import java.util.*;
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-	    Scanner sc=new Scanner(System.in);
-	    int t=sc.nextInt();
-	    while(t-->0){
-	        int n=sc.nextInt();
-	        int m=sc.nextInt();
-	        int div=n/m;
-	        if(div%2==0 && n%m==0){
-	            System.out.println("Yes");
-	        }
-	        else{
-	            System.out.println("No");
-	        }
-	    }
-		
-    }
-}
+```py
+for i in range(int(input())):
+        n,m=map(int,input().split())
+        print("YES") if (n/m)%2==0 else print("NO")
 ```
 
 ---
