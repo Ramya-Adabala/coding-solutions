@@ -56,7 +56,7 @@ No
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T02:11:43.364Z  
+**Submitted:** 2026-11-30T00:37:25.792Z  
 
 ```py
 for i in range(int(input())):
