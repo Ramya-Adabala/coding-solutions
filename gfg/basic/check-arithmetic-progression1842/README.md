@@ -25,7 +25,7 @@ Explanation: there is no rearrangment which can forms an arithmetic progression.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-11T13:27:52.193Z  
+**Submitted:** 2026-11-30T00:40:26.245Z  
 
 ```java
 class Solution {
