@@ -54,40 +54,19 @@ Output
 
 ## Solution
 
-**Language:** Java  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-06T05:09:38.533Z  
+**Submitted:** 2026-11-30T00:38:15.085Z  
 
-```java
-import java.util.*;
-import java.lang.*;
-import java.io.*;
-
-class Codechef
-{
-    public static void main (String[] args) throws java.lang.Exception
-    {
-        // Using Scanner to read input
-        Scanner sc = new Scanner(System.in);
-        
-        // Read the number of test cases
-        int t = sc.nextInt();
-        
-        while(t-- > 0) {
-            int x = sc.nextInt(); // Target stair
-            int y = sc.nextInt(); // Size of the large step
-            
-            // Calculate minimum moves: max Y-steps + remaining 1-steps
-            int minMoves = (x / y) + (x % y);
-            
-            // Output the result for the current test case
-            System.out.println(minMoves);
-        }
-        
-        sc.close();
-    }
-}
+```py
+# Read the number of test cases
+for _ in range(int(input())):
+    # Read X and Y for each test case
+    x, y = map(int, input().split())
+    
+  
+    print(x // y + x % y)
 ```
 
 ---
