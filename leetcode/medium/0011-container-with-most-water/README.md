@@ -14,6 +14,8 @@ Return  *the maximum amount of water a container can store*.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -42,9 +44,9 @@ Output: 1
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 83.23%)  
-**Memory:** 77 MB (beats 93.06%)  
-**Submitted:** 2026-09-04T15:51:52.788Z  
+**Runtime:** 5 ms (beats 83.85%)  
+**Memory:** 76.5 MB (beats 92.88%)  
+**Submitted:** 2026-11-30T00:41:02.437Z  
 
 ```java
 public class Solution {
