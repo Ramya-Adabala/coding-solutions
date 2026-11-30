@@ -55,8 +55,8 @@ Explanation: There is no cycle in the linked list.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 46 MB (beats 96.20%)  
-**Submitted:** 2026-11-04T04:59:33.392Z  
+**Memory:** 46 MB (beats 89.16%)  
+**Submitted:** 2026-11-30T13:15:47.462Z  
 
 ```java
 /**
