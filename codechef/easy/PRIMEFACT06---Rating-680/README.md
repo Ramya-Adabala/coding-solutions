@@ -4,53 +4,82 @@
 
 ## Problem
 
-_Description not available._
+### Counting Divisors - I
+
+Given a positive integer $N$, the objective is to return the count of divisors of the number $N$ including the number $1$ and the number $N$ itself.
+
+For example, if $x=18$, the correct answer is $6$ because its divisors are $1, 2, 3, 6, 9,18$.
+
+Note that we want to also count factors which aren't prime.
+
+### Input Format
+
+The first line contains a single integer $T$ denoting the number of testcase
+
+The only line of each test case contains an integer $N$ whose divisor count has to be returned.
+
+### Output Format
+
+For each integer, print the number of its divisors.
+
+### Constraints
+- $1 \leq T \leq 100$
+- $1 \leq N \leq 1000$
+### Sample 1:
+Input
+Output
+
+```
+3
+16
+17
+18
+
+```
+
+```
+5
+2
+6
+```
 
 ## Solution
 
-**Language:** default  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:13:04.805Z  
+**Submitted:** 2026-11-30T13:13:15.634Z  
 
-```default
-import java.util.HashSet;
-import java.util.Scanner;
-import java.util.Set;
+```java
+import java.util.*;
+import java.lang.*;
+import java.io.*;
 
-public class Main {
-    public static int distinctPrimeFactors(int n) {
-        Set<Integer> primes = new HashSet<>();
-        int x = n;
-        for (int i = 2; i * i <= x; i++) {
-            while (n % i == 0) {
-                n /= i;
-                primes.add(i);
+class Codechef
+{
+    public static void main (String[] args) throws java.lang.Exception
+    {
+        Scanner sc = new Scanner(System.in);
+
+        int T = sc.nextInt();
+
+        while (T-- > 0)
+        {
+            int N = sc.nextInt();
+            int count = 0;
+
+            for (int i = 1; i <= N; i++)
+            {
+                if (N % i == 0)
+                {
+                    count++;
+                }
             }
-        }
 
-        if (n > 2) {
-            primes.add(n);
-        }
-
-        return primes.size();
-    }
-
-    public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int t = scanner.nextInt();
-
-        for (int i = 0; i < t; i++) {
-            int num = scanner.nextInt();
-            if (num <= 2) {
-                System.out.println(1);
-                continue;
-            }
-            System.out.println(distinctPrimeFactors(num));
+            System.out.println(count);
         }
     }
 }
-
 ```
 
 ---
