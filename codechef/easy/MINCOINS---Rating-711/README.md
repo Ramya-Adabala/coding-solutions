@@ -51,36 +51,26 @@ Output
 
 ## Solution
 
-**Language:** Java  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-25T03:34:43.511Z  
+**Submitted:** 2026-11-30T00:39:05.177Z  
 
-```java
-import java.util.*;
-import java.lang.*;
-import java.io.*;
+```py
+# Read the number of test cases
+t = int(input())
 
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		// your code goes here
-		Scanner sc=new Scanner(System.in);
-		int t=sc.nextInt();
-		int five=5,ten=10;
-		while(t-->0){
-		    int x=sc.nextInt();
-		    if(x%10==0) System.out.println(x/10);
-		    else if(x%10==5){
-		        int s=(x/10)+1;
-		        System.out.println(s);
-		    }
-		    else System.out.println(-1);
-
-	}}
-}
-
+for _ in range(t):
+    x = int(input())
+    
+    # If x is not divisible by 5, it's impossible to form
+    if x % 5 != 0:
+        print(-1)
+    else:
+        # If x is divisible by 10, we divide by 10. 
+        # Otherwise, we use (x // 10) 10-rupee coins plus 1 5-rupee coin.
+        # This mathematical formula (x + 5) // 10 handles both cases neatly!
+        print((x + 5) // 10)
 ```
 
 ---
