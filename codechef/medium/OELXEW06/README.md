@@ -11,7 +11,7 @@ _Description not available._
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-16T11:07:06.167Z  
+**Submitted:** 2026-12-02T13:50:38.944Z  
 
 ```java
 // This is a class named Codechef
