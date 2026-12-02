@@ -56,9 +56,9 @@ Explanation: Joe is the only employee who earns more than his manager.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 351 ms (beats 85.64%)  
+**Runtime:** 482 ms (beats 35.79%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-02T13:53:30.069Z  
+**Submitted:** 2026-12-02T13:53:24.137Z  
 
 ```sql
 # Write your MySQL query statement below
