@@ -11,7 +11,7 @@ _Description not available._
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T13:55:30.027Z  
+**Submitted:** 2026-12-02T13:55:38.618Z  
 
 ```java
 class Solution {
