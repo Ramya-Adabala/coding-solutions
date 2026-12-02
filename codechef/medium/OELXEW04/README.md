@@ -20,7 +20,7 @@ Array for city names declared but not yet initialized.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-16T11:07:04.464Z  
+**Submitted:** 2026-12-02T13:50:37.310Z  
 
 ```java
 // This is a class named Codechef
