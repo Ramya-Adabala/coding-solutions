@@ -8,6 +8,8 @@ Given an array `nums` of `n` integers where `nums[i]` is in the range `[1, n]`, 
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -39,9 +41,9 @@ Output: [2]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 53.38%)  
-**Memory:** 66.4 MB (beats 96.94%)  
-**Submitted:** 2026-11-07T03:55:33.992Z  
+**Runtime:** 6 ms (beats 82.41%)  
+**Memory:** 66.7 MB (beats 67.09%)  
+**Submitted:** 2026-12-04T04:31:16.515Z  
 
 ```java
 class Solution {
