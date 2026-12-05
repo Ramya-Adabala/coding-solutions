@@ -4,7 +4,8 @@
 
 ## Problem
 
-Given an array  **arr[]**  that contains integers. You need to print the elements of the array in a single line with a space between them.
+Given an array  **arr[]** of size n that contains integers. Print the elements of the array in a single line with a space between them.
+
  **Note:**  Don't add a new line at the end.
 
  **Examples:** 
@@ -26,7 +27,7 @@ Explanation: Just traverse and print the numbers.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-24T11:48:16.300Z  
+**Submitted:** 2026-12-05T16:35:13.780Z  
 
 ```java
 class Solution {
