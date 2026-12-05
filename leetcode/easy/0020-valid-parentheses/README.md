@@ -14,6 +14,8 @@ An input string is valid if:
 
  
 
+Original
+Java
  **Example 1:** 
 
  **Input:**  s = "()"
@@ -54,9 +56,9 @@ An input string is valid if:
 ## Solution
 
 **Language:** Java  
-**Runtime:** 3 ms (beats 85.93%)  
-**Memory:** 43.3 MB (beats 57.02%)  
-**Submitted:** 2026-10-02T05:40:48.465Z  
+**Runtime:** 3 ms (beats 94.06%)  
+**Memory:** 42.3 MB (beats 96.33%)  
+**Submitted:** 2026-12-05T16:36:16.928Z  
 
 ```java
 class Solution {
