@@ -1,34 +1,38 @@
-import java.util.Scanner;
+import java.io.*;
+import java.util.*;
 
 public class Main {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        int n = sc.nextInt(); // Number of nodes
-        int m = sc.nextInt(); // Number of edges
-
-        // Create the adjacency matrix
-        // All elements are initialized to zero by default
-        int[][] adjMatrix = new int[n + 1][n + 1];
-
-        // Take input for all edges
+    public static void main(String[] args) throws IOException {
+        // Using BufferedReader and StringTokenizer for ultra-fast parsing
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        String line = br.readLine();
+        if (line == null) return;
+        
+        StringTokenizer st = new StringTokenizer(line);
+        int n = Integer.parseInt(st.nextToken());
+        int m = Integer.parseInt(st.nextToken());
+        
+        int[][] adjMatrix = new int[n][n];
+        
         for (int i = 0; i < m; i++) {
-            int u = sc.nextInt();
-            int v = sc.nextInt();
-
-            // Adding an edge from u to v
-            adjMatrix[u][v] = 1; 
-            adjMatrix[v][u] = 1;
+            st = new StringTokenizer(br.readLine());
+            int u = Integer.parseInt(st.nextToken());
+            int v = Integer.parseInt(st.nextToken());
+            adjMatrix[u - 1][v - 1] = 1;
+            adjMatrix[v - 1][u - 1] = 1;
         }
-
-        // Printing the adjacency matrix
-        for (int i = 1; i <= n; i++) {
-            for (int j = 1; j <= n; j++) {
-                System.out.print(adjMatrix[i][j] + " ");
+        
+        // Accumulate output via StringBuilder to prevent TLE
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                sb.append(adjMatrix[i][j]);
+                if (j < n - 1) {
+                    sb.append(" ");
+                }
             }
-            System.out.println();
+            sb.append("\n");
         }
-
-        sc.close();
+        System.out.print(sb.toString());
     }
 }
