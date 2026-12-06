@@ -33,7 +33,7 @@ The string should consist of only alphabets.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-18T14:26:36.362Z  
+**Submitted:** 2026-12-06T03:00:52.527Z  
 
 ```java
 // User function Template for Java
