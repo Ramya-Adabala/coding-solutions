@@ -1,10 +1,10 @@
-# Doubling the Value
+# Double with Every Match
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Basic-red)
 
 ## Problem
 
-Given an array  **arr**  and an integer  **b**, traverse the array (from the beginning) and if the element in array is b,  **double**  b and continue traversal. Find the value of b after the complete traversal.
+Given an array  **arr**  and an integer  **b**, traverse the array (from the beginning) and if the element in array is b, double b and continue traversal. Find the value of b after the complete traversal.
 
  **Examples :** 
 
@@ -28,7 +28,7 @@ Explanation: b is initially 3. We get 3 2nd time, hence b becomes 6.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-22T13:09:38.587Z  
+**Submitted:** 2026-12-06T03:01:11.874Z  
 
 ```java
 class Solution {
