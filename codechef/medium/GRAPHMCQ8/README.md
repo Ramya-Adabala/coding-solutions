@@ -13,7 +13,7 @@ Solve the given MCQ.
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T01:27:24.260Z  
+**Submitted:** 2026-12-07T01:27:26.986Z  
 
 ```cpp
 import java.util.*;
