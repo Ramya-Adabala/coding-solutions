@@ -28,7 +28,7 @@ Explanation: There are 3 substrings from the given string. They are "11", "101",
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-15T06:38:29.857Z  
+**Submitted:** 2026-12-07T01:28:10.404Z  
 
 ```java
 class Solution {
