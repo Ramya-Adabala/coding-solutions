@@ -46,9 +46,9 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 17.72%)  
-**Memory:** 47 MB (beats 6.79%)  
-**Submitted:** 2026-11-12T15:44:27.367Z  
+**Runtime:** 6 ms (beats 54.04%)  
+**Memory:** 47 MB (beats 11.19%)  
+**Submitted:** 2026-12-07T01:28:50.203Z  
 
 ```java
 import java.util.*;
