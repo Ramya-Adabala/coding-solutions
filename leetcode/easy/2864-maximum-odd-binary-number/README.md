@@ -45,9 +45,9 @@ Explanation: One of the '1's must be in the last position. The maximum number th
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.9 MB  
-**Submitted:** 2026-12-08T09:17:16.524Z  
+**Runtime:** 4 ms (beats 22.01%)  
+**Memory:** 43.9 MB (beats 92.27%)  
+**Submitted:** 2026-12-08T09:17:21.267Z  
 
 ```java
 class Solution {
