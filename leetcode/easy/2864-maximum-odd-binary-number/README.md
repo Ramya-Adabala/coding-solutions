@@ -46,27 +46,25 @@ Explanation: One of the '1's must be in the last position. The maximum number th
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 42.3 MB  
-**Submitted:** 2026-12-08T09:16:58.846Z  
+**Memory:** 41.9 MB  
+**Submitted:** 2026-12-08T09:17:16.524Z  
 
 ```java
-import java.util.Arrays;
-
 class Solution {
     public String maximumOddBinaryNumber(String s) {
-        char[] chars = s.toCharArray();
-        Arrays.sort(chars);
-        for (int i = chars.length - 1; i >= 0; i--) {
-            if (chars[i] == '1') {
-                char temp = chars[i];
-                chars[i] = chars[chars.length - 1];
-                chars[chars.length - 1] = temp;
-                break;
-            }
+        int cnt1 = 0, cnt0 = 0;
+        for (char a : s.toCharArray()) {
+            if (a == '1') cnt1++;
+            else if (a == '0') cnt0++;
         }
-        return new String(chars);
+        StringBuilder ans = new StringBuilder();
+        ans.append("1".repeat(cnt1 - 1));
+        ans.append("0".repeat(cnt0));
+        ans.append("1");
+        return ans.toString();
     }
 }
+
 
 ```
 
