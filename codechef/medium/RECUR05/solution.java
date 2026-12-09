@@ -4,6 +4,7 @@ public class Main {
     static int fib(int n) {
         //Write your code here
         if(n==1) return 0;
+        if(n==2) return 1;
         else return fib(n-1)+fib(n-2);
     }
 
