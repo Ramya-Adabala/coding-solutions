@@ -15,7 +15,7 @@ If we call the `linear_search()` function with index 0 to iterate through the ar
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T06:04:16.584Z  
+**Submitted:** 2026-12-09T06:04:39.989Z  
 
 ```cpp
 static void printPattern(int n) {
