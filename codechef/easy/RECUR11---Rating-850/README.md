@@ -47,21 +47,20 @@ No
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T06:08:58.312Z  
+**Submitted:** 2026-12-09T06:09:14.582Z  
 
 ```java
 import java.util.Scanner;
 
 class Codechef {
     static String checkPalindrome(String s, int n) {
-        //Write your code here
-        int i=0,j=n-1;
-        while(i<=j){
-        if(s.charAt(i)==s.charAt(j)){
-            i++;j--;
+        if (n > s.length() / 2) {
+            return "Yes";
         }
-        else return "NO";}
-    return "Yes";
+        if (s.charAt(n) != s.charAt(s.length() - n - 1)) {
+            return "No";
+        }
+        return checkPalindrome(s, n + 1);
     }
 
     public static void main(String[] args) {
