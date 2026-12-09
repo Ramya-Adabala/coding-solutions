@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Main {
+    static int Factorial(int n) {
+        // Write your code here
+        if(n==0 || n==1) return 1;
+        else return Factorial(n-1);
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int n = scanner.nextInt();
+        System.out.println(Factorial(n));
+        scanner.close();
+    }
+}
