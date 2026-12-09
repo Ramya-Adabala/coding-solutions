@@ -47,7 +47,7 @@ No
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T06:08:52.453Z  
+**Submitted:** 2026-12-09T06:08:58.312Z  
 
 ```java
 import java.util.Scanner;
