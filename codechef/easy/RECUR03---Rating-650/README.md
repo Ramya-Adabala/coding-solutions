@@ -57,7 +57,7 @@ Factorial of $0$ is $1$
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T05:56:25.429Z  
+**Submitted:** 2026-12-09T05:56:54.061Z  
 
 ```java
 import java.util.Scanner;
@@ -66,7 +66,7 @@ public class Main {
     static int Factorial(int n) {
         // Write your code here
         if(n==0 || n==1) return 1;
-        else return Factorial(n-1);
+        else return n*Factorial(n-1);
     }
 
     public static void main(String[] args) {
