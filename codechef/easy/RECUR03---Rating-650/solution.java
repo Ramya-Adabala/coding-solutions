@@ -4,7 +4,7 @@ public class Main {
     static int Factorial(int n) {
         // Write your code here
         if(n==0 || n==1) return 1;
-        else return Factorial(n-1);
+        else return n*Factorial(n-1);
     }
 
     public static void main(String[] args) {
