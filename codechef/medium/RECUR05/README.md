@@ -57,7 +57,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T05:57:59.218Z  
+**Submitted:** 2026-12-09T05:58:27.741Z  
 
 ```java
 import java.util.Scanner;
@@ -66,6 +66,7 @@ public class Main {
     static int fib(int n) {
         //Write your code here
         if(n==1) return 0;
+        if(n==2) return 1;
         else return fib(n-1)+fib(n-2);
     }
 
