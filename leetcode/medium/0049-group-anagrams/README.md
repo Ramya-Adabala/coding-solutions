@@ -8,6 +8,8 @@ Given an array of strings `strs`, group the anagrams together. You can return th
 
  
 
+Original
+Java
  **Example 1:** 
 
  **Input:**  strs = ["eat","tea","tan","ate","nat","bat"]
@@ -43,9 +45,9 @@ Given an array of strings `strs`, group the anagrams together. You can return th
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 77.89%)  
-**Memory:** 49 MB (beats 94.86%)  
-**Submitted:** 2026-11-08T09:30:44.602Z  
+**Runtime:** 8 ms (beats 44.62%)  
+**Memory:** 48.8 MB (beats 95.04%)  
+**Submitted:** 2026-12-10T05:30:23.725Z  
 
 ```java
 class Solution {
