@@ -39,9 +39,9 @@ Output: "56088"
 ## Solution
 
 **Language:** Java  
-**Runtime:** 3 ms (beats 85.65%)  
-**Memory:** 43.2 MB (beats 75.98%)  
-**Submitted:** 2026-11-14T01:17:23.344Z  
+**Runtime:** 3 ms (beats 95.17%)  
+**Memory:** 42.6 MB (beats 97.43%)  
+**Submitted:** 2026-12-11T01:50:17.858Z  
 
 ```java
 class Solution
