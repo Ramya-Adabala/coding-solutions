@@ -27,7 +27,7 @@ Explanation: Here arr[1] = 1 exists.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-05T10:22:29.780Z  
+**Submitted:** 2026-12-12T02:28:03.234Z  
 
 ```java
 // User function Template for Java
