@@ -18,6 +18,8 @@ Return `s` after replacing all digits. It is  **guaranteed**  that `shift(s[i-1]
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -53,8 +55,8 @@ Explanation: The digits are replaced as follows:
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.1 MB (beats 99.33%)  
-**Submitted:** 2026-10-20T13:18:44.534Z  
+**Memory:** 42.2 MB (beats 78.92%)  
+**Submitted:** 2026-12-13T04:18:35.827Z  
 
 ```java
 class Solution {
