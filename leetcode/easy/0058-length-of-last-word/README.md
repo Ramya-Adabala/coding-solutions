@@ -10,6 +10,8 @@ A  **word**  is a maximal substring consisting of non-space characters only.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -49,8 +51,8 @@ Explanation: The last word is "joyboy" with length 6.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.9 MB (beats 83.88%)  
-**Submitted:** 2026-09-04T15:52:19.729Z  
+**Memory:** 42.7 MB (beats 31.38%)  
+**Submitted:** 2026-12-14T12:55:15.895Z  
 
 ```java
 class Solution {
