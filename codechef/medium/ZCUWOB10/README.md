@@ -6,23 +6,21 @@
 
 ### Sum of Odd Numbers in Range
 
-Write a program to compute the sum of all odd numbers within a given range using a  **for loop with range and conditional statements**.
+Write a program to compute the sum of all odd numbers within a given range using a **for loop with range and conditional statements**.
 
  **Steps to Complete:** 
 
 - Prompt the user to enter the start and end values.
-- Use a for loop to iterate through the range.
-- Check if the current number is odd (number % 2 != 0) and add it to sum.
-- Print the total sum after the loop ends.
+- Use a **for loop** to iterate through the range.
+- Check if the current number is odd (`number % 2 != 0`) and add it to `sum`.
+- Print the **total sum** after the loop ends.
 ### Sample 1:
 Input
 Output
-
 ```
 1
 10
 ```
-
 ```
 Sum of odd numbers: 25 
 ```
@@ -30,9 +28,9 @@ Sum of odd numbers: 25
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.09 s  
 **Memory:** N/A  
-**Submitted:** 2026-11-19T15:34:32.198Z  
+**Submitted:** 2026-12-16T10:17:06.227Z  
 
 ```java
 import java.util.Scanner;
