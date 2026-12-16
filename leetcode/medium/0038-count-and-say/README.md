@@ -4,22 +4,22 @@
 
 ## Problem
 
-The  **count-and-say**  sequence is a sequence of digit strings defined by the recursive formula:
+The **count-and-say** sequence is a sequence of digit strings defined by the recursive formula:
 
-- countAndSay(1) = "1"
-- countAndSay(n) is the run-length encoding of countAndSay(n - 1).
+- `countAndSay(1) = "1"`
+- `countAndSay(n)` is the run-length encoding of `countAndSay(n - 1)`.
 
 Run-length encoding (RLE) is a string compression method that works by replacing each maximal group of consecutive identical characters with the concatenation of the length of the group followed by the character itself. For example, to compress the string `"3322251"` we replace `"33"` with `"23"`, replace `"222"` with `"32"`, replace `"5"` with `"15"`, and replace `"1"` with `"11"`. Thus the compressed string becomes `"23321511"`.
 
-Given a positive integer `n`, return  *the* `nth` *element of the  **count-and-say**  sequence*.
+Given a positive integer `n`, return *the* `nth` *element of the **count-and-say** sequence*.
 
  
 
  **Example 1:** 
 
- **Input:**  n = 4
+ **Input:** n = 4
 
- **Output:**  "1211"
+ **Output:** "1211"
 
  **Explanation:** 
 
@@ -33,9 +33,9 @@ countAndSay(4) = RLE of "21" = "1211"
 
  **Example 2:** 
 
- **Input:**  n = 1
+ **Input:** n = 1
 
- **Output:**  "1"
+ **Output:** "1"
 
  **Explanation:** 
 
@@ -45,18 +45,18 @@ This is the base case.
 
  **Constraints:** 
 
-- 1 <= n <= 30
+- `1 <= n <= 30`
 
  
 
- **Follow up:**  Could you solve it iteratively?
+ **Follow up:** Could you solve it iteratively?
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 8 ms (beats 59.47%)  
-**Memory:** 42.7 MB (beats 91.88%)  
-**Submitted:** 2026-10-06T10:44:52.292Z  
+**Runtime:** 8 ms (beats 64.57%)  
+**Memory:** 42.7 MB (beats 26.69%)  
+**Submitted:** 2026-12-16T10:20:15.737Z  
 
 ```java
 class Solution {
