@@ -72,9 +72,9 @@ Invalid Input
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.09 s  
+**Runtime:** 0.10 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-16T10:19:13.069Z  
+**Submitted:** 2026-12-17T12:04:07.315Z  
 
 ```java
 import java.util.Scanner;
