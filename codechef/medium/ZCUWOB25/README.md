@@ -43,7 +43,7 @@ EVEN 3   EVEN 5   EVEN
 **Language:** Java  
 **Runtime:** 0.09 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-18T13:12:09.665Z  
+**Submitted:** 2026-12-19T14:10:31.301Z  
 
 ```java
 import java.util.Scanner;
