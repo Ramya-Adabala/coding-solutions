@@ -38,15 +38,15 @@ Output: false
 
  **Constraints:** 
 
-- The number of nodes in both trees is in the range [0, 100].
-- -104 <= Node.val <= 104
+- The number of nodes in both trees is in the range `[0, 100]`.
+- `-104 <= Node.val <= 104`
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.4 MB (beats 62.00%)  
-**Submitted:** 2026-12-03T15:28:10.119Z  
+**Memory:** 42.8 MB (beats 6.11%)  
+**Submitted:** 2026-12-20T09:51:55.909Z  
 
 ```java
 class Solution {
