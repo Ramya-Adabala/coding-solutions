@@ -6,9 +6,9 @@
 
 You are given the heads of two sorted linked lists `list1` and `list2`.
 
-Merge the two lists into one  **sorted**  list. The list should be made by splicing together the nodes of the first two lists.
+Merge the two lists into one **sorted** list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
 
-Return  *the head of the merged linked list*.
+Return *the head of the merged linked list*.
 
  
 
@@ -40,16 +40,16 @@ Output: [0]
 
  **Constraints:** 
 
-- The number of nodes in both lists is in the range [0, 50].
-- -100 <= Node.val <= 100
-- Both list1 and list2 are sorted in non-decreasing order.
+- The number of nodes in both lists is in the range `[0, 50]`.
+- `-100 <= Node.val <= 100`
+- Both `list1` and `list2` are sorted in **non-decreasing** order.
 
 ## Solution
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 44.3 MB (beats 38.39%)  
-**Submitted:** 2026-09-19T09:19:37.575Z  
+**Memory:** 43.5 MB (beats 90.66%)  
+**Submitted:** 2026-12-21T00:30:18.599Z  
 
 ```java
 /**
