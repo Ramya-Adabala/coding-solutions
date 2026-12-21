@@ -25,7 +25,7 @@ Outside loop: 10
 **Language:** Java  
 **Runtime:** 0.04 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T09:51:23.390Z  
+**Submitted:** 2026-12-21T00:27:22.415Z  
 
 ```java
 class Codechef {
