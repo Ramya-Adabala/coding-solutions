@@ -27,7 +27,7 @@ Output
 **Language:** Java  
 **Runtime:** 0.09 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T00:29:15.024Z  
+**Submitted:** 2026-12-22T08:21:49.790Z  
 
 ```java
 import java.util.Scanner; // Import the Scanner class for user input
