@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an array of strings `strs`, group the anagrams together. You can return the answer in  **any order**.
+Given an array of strings `strs`, group the anagrams together. You can return the answer in **any order**.
 
  
 
@@ -12,42 +12,42 @@ Original
 Java
  **Example 1:** 
 
- **Input:**  strs = ["eat","tea","tan","ate","nat","bat"]
+ **Input:** strs = ["eat","tea","tan","ate","nat","bat"]
 
- **Output:**  [["bat"],["nat","tan"],["ate","eat","tea"]]
+ **Output:** [["bat"],["nat","tan"],["ate","eat","tea"]]
 
  **Explanation:** 
 
-- There is no string in strs that can be rearranged to form "bat".
-- The strings "nat" and "tan" are anagrams as they can be rearranged to form each other.
-- The strings "ate", "eat", and "tea" are anagrams as they can be rearranged to form each other.
+- There is no string in strs that can be rearranged to form `"bat"`.
+- The strings `"nat"` and `"tan"` are anagrams as they can be rearranged to form each other.
+- The strings `"ate"`, `"eat"`, and `"tea"` are anagrams as they can be rearranged to form each other.
 
  **Example 2:** 
 
- **Input:**  strs = [""]
+ **Input:** strs = [""]
 
- **Output:**  [[""]]
+ **Output:** [[""]]
 
  **Example 3:** 
 
- **Input:**  strs = ["a"]
+ **Input:** strs = ["a"]
 
- **Output:**  [["a"]]
+ **Output:** [["a"]]
 
  
 
  **Constraints:** 
 
-- 1 <= strs.length <= 104
-- 0 <= strs[i].length <= 100
-- strs[i] consists of lowercase English letters.
+- `1 <= strs.length <= 104`
+- `0 <= strs[i].length <= 100`
+- `strs[i]` consists of lowercase English letters.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 8 ms (beats 44.62%)  
-**Memory:** 48.8 MB (beats 95.04%)  
-**Submitted:** 2026-12-10T05:30:23.725Z  
+**Runtime:** 7 ms (beats 85.96%)  
+**Memory:** 49.4 MB (beats 39.11%)  
+**Submitted:** 2026-12-23T14:34:44.730Z  
 
 ```java
 class Solution {
