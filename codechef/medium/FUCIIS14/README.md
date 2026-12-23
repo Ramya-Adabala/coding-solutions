@@ -35,9 +35,9 @@ Multiplication Table for 7 up to 6:
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.11 s  
+**Runtime:** 0.16 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-22T08:23:25.417Z  
+**Submitted:** 2026-12-23T14:34:25.888Z  
 
 ```java
 import java.util.Scanner;
