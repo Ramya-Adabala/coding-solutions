@@ -23,9 +23,9 @@ The sum of the first 5 natural numbers is: 15
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.09 s  
+**Runtime:** 0.11 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-23T14:34:41.572Z  
+**Submitted:** 2026-12-24T09:54:59.215Z  
 
 ```java
 import java.util.Scanner; // Import the Scanner class for user input
