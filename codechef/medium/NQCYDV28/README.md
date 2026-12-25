@@ -36,8 +36,7 @@ Main.java:5: error: ';' expected
 
 ```
 
-It is clearly saying that a ; (semi-colon) is expected after the println statement.
-The error goes away after adding ; (semi-colon).
+It is clearly saying that a ; (semi-colon) is expected after the println statement. The error goes away after adding ; (semi-colon).
 
 ### Task
 - Submit the code present in IDE as it is.
@@ -47,9 +46,9 @@ The error goes away after adding ; (semi-colon).
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.02 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-06T05:00:58.510Z  
+**Submitted:** 2026-12-25T01:51:47.176Z  
 
 ```java
 class CodeChef {
