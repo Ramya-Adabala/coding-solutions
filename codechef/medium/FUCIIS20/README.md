@@ -25,9 +25,9 @@ The sum of even numbers is: 30
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.14 s  
+**Runtime:** 0.08 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T09:55:34.741Z  
+**Submitted:** 2026-12-25T01:50:54.091Z  
 
 ```java
 import java.util.Scanner; // Import the Scanner class for user input
