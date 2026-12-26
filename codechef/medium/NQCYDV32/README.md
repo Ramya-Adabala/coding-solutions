@@ -15,8 +15,7 @@ int numerator = 10;
 int denominator = 0;
 
 ```
-
-- When you try to divide the numerator by the denominator, it results in an ArithmeticException.
+- When you try to divide the numerator by the denominator, it results in an `ArithmeticException`.
 - Dividing by zero is mathematically undefined, and Java throws an error when this operation is attempted.
 
 When executed, the code will display:
@@ -32,9 +31,9 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.04 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-06T05:02:05.787Z  
+**Submitted:** 2026-12-26T14:41:01.881Z  
 
 ```java
 import java.util.Scanner;
