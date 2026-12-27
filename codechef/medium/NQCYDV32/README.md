@@ -33,7 +33,7 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
 **Language:** Java  
 **Runtime:** 0.04 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T14:41:01.881Z  
+**Submitted:** 2026-12-27T06:46:21.948Z  
 
 ```java
 import java.util.Scanner;
