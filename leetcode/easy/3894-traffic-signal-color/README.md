@@ -8,19 +8,21 @@ You are given an integer `timer` representing the remaining time (in seconds) on
 
 The signal follows these rules:
 
-- If timer == 0, the signal is "Green"
-- If timer == 30, the signal is "Orange"
-- If 30 < timer <= 90, the signal is "Red"
+- If `timer == 0`, the signal is `"Green"`
+- If `timer == 30`, the signal is `"Orange"`
+- If `30 < timer <= 90`, the signal is `"Red"`
 
 Return the current state of the signal. If none of the above conditions are met, return `"Invalid"`.
 
  
 
+Original
+Java
  **Example 1:** 
 
- **Input:**  timer = 60
+ **Input:** timer = 60
 
- **Output:**  "Red"
+ **Output:** "Red"
 
  **Explanation:** 
 
@@ -28,9 +30,9 @@ Since `timer = 60`, and `30 < timer <= 90`, the answer is `"Red"`.
 
  **Example 2:** 
 
- **Input:**  timer = 5
+ **Input:** timer = 5
 
- **Output:**  "Invalid"
+ **Output:** "Invalid"
 
  **Explanation:** 
 
@@ -40,14 +42,14 @@ Since `timer = 5`, it does not satisfy any of the given conditions, the answer i
 
  **Constraints:** 
 
-- 0 <= timer <= 1000
+- `0 <= timer <= 1000`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 77.31%)  
-**Memory:** 43.4 MB (beats 50.79%)  
-**Submitted:** 2026-08-21T10:30:20.999Z  
+**Runtime:** 1 ms (beats 100.00%)  
+**Memory:** 43 MB (beats 50.06%)  
+**Submitted:** 2026-12-27T06:47:02.335Z  
 
 ```java
 class Solution {
