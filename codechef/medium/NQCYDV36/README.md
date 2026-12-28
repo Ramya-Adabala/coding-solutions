@@ -18,9 +18,9 @@ Average = (num1 + num2 + num3) / 3
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.04 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-06T05:03:25.336Z  
+**Submitted:** 2026-12-28T15:19:33.659Z  
 
 ```java
 class CodeChef {
