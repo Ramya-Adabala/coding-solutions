@@ -7,9 +7,9 @@
 The string `"PAYPALISHIRING"` is written in a zigzag pattern on a given number of rows like this: (you may want to display this pattern in a fixed font for better legibility)
 
 ```
-P   A   H   N
+P A   H N
 A P L S I I G
-Y   I   R
+Y I   R
 
 ```
 
@@ -24,6 +24,8 @@ string convert(string s, int numRows);
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -38,10 +40,10 @@ Output: "PAHNAPLSIIGYIR"
 Input: s = "PAYPALISHIRING", numRows = 4
 Output: "PINALSIGYAHRPI"
 Explanation:
-P     I    N
-A   L S  I G
-Y A   H R
-P     I
+P I    N
+A L S I G
+Y A H R
+P I
 
 ```
 
@@ -57,16 +59,16 @@ Output: "A"
 
  **Constraints:** 
 
-- 1 <= s.length <= 1000
-- s consists of English letters (lower-case and upper-case), ',' and '.'.
-- 1 <= numRows <= 1000
+- `1 <= s.length <= 1000`
+- `s` consists of English letters (lower-case and upper-case), `','` and `'.'`.
+- `1 <= numRows <= 1000`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 25.15%)  
-**Memory:** 46.5 MB (beats 59.51%)  
-**Submitted:** 2026-11-08T09:26:21.301Z  
+**Runtime:** 7 ms (beats 30.96%)  
+**Memory:** 46.5 MB (beats 17.60%)  
+**Submitted:** 2026-12-28T15:19:43.959Z  
 
 ```java
 
