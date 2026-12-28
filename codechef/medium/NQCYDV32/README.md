@@ -31,9 +31,9 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.04 s  
+**Runtime:** 0.06 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-27T06:46:21.948Z  
+**Submitted:** 2026-12-28T15:16:43.706Z  
 
 ```java
 import java.util.Scanner;
