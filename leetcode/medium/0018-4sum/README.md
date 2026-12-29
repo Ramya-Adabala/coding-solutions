@@ -4,13 +4,13 @@
 
 ## Problem
 
-Given an array `nums` of `n` integers, return  *an array of all the  **unique**  quadruplets*  `[nums[a], nums[b], nums[c], nums[d]]` such that:
+Given an array `nums` of `n` integers, return *an array of all the **unique** quadruplets* `[nums[a], nums[b], nums[c], nums[d]]` such that:
 
-- 0 <= a, b, c, d < n
-- a, b, c, and d are distinct.
-- nums[a] + nums[b] + nums[c] + nums[d] == target
+- `0 <= a, b, c, d < n`
+- `a`, `b`, `c`, and `d` are **distinct**.
+- `nums[a] + nums[b] + nums[c] + nums[d] == target`
 
-You may return the answer in  **any order**.
+You may return the answer in **any order**.
 
  
 
@@ -36,16 +36,16 @@ Output: [[2,2,2,2]]
 
  **Constraints:** 
 
-- 1 <= nums.length <= 200
-- -109 <= nums[i] <= 109
-- -109 <= target <= 109
+- `1 <= nums.length <= 200`
+- `-109 <= nums[i] <= 109`
+- `-109 <= target <= 109`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 24 ms (beats 13.00%)  
-**Memory:** 45 MB (beats 94.05%)  
-**Submitted:** 2026-12-09T06:10:14.853Z  
+**Runtime:** 21 ms (beats 40.20%)  
+**Memory:** 45.3 MB (beats 59.78%)  
+**Submitted:** 2026-12-29T07:58:32.540Z  
 
 ```java
 class Solution {
