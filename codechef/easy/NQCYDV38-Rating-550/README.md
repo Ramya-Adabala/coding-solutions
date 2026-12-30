@@ -35,9 +35,9 @@ hlh
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.10 s  
+**Runtime:** 0.09 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-29T07:56:47.429Z  
+**Submitted:** 2026-12-30T09:00:00.532Z  
 
 ```java
 import java.util.Scanner;
