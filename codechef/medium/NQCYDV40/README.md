@@ -34,9 +34,9 @@ This example illustrates how you can use a loop and print statements to track th
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.05 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-12T02:50:19.624Z  
+**Submitted:** 2026-12-30T09:01:01.402Z  
 
 ```java
 class CodeChef {
