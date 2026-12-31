@@ -26,9 +26,9 @@ The elements of the string are: 12345
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.03 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-12T02:51:17.170Z  
+**Submitted:** 2026-12-31T02:24:13.089Z  
 
 ```java
 class CodeChef {
