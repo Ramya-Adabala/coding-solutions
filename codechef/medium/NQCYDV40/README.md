@@ -36,7 +36,7 @@ This example illustrates how you can use a loop and print statements to track th
 **Language:** Java  
 **Runtime:** 0.05 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T09:01:01.402Z  
+**Submitted:** 2026-12-31T02:23:51.122Z  
 
 ```java
 class CodeChef {
